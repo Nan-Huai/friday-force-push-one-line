@@ -1,0 +1,1 @@
+{"description":"One line an AI agent offers right after force-pushing main on a Friday.","license":"MIT","name":"friday-force-push-one-line","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
